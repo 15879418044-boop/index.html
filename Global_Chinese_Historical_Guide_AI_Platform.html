@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Chinese Historical Guide AI Platform</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#faf7f0;color:#222}
+header{background:white;padding:20px 8%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
+.logo{font-weight:bold;color:#9b6d25;font-size:20px}
+nav a{margin:0 12px;text-decoration:none;color:#333}
+.btn{background:#c9973e;color:white;padding:10px 20px;border-radius:20px}
+section{padding:60px 10%}
+.hero{text-align:center;background:linear-gradient(#0005,#0005),url('product.png');background-size:cover;color:white;height:450px;display:flex;align-items:center;justify-content:center}
+h1{font-size:48px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card,.box{background:white;padding:30px;border-radius:20px;box-shadow:0 5px 20px #0002}
+.search input{width:70%;padding:15px;border-radius:20px;border:1px solid #ccc}
+button{padding:12px 25px;border:0;border-radius:20px;background:#c9973e;color:white}
+.guide{display:flex;gap:30px}
+.chat{background:#222;color:white;padding:20px;border-radius:20px}
+.message{background:#555;padding:10px;margin:10px;border-radius:10px}
+footer{text-align:center;background:#222;color:white;padding:25px}
+@media(max-width:900px){.cards{grid-template-columns:1fr}.guide{flex-direction:column}}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">🌏 Global Chinese Historical Guide AI Platform</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#search">AI Search</a>
+<a href="#guides">Guides</a>
+<a href="#booking">Booking</a>
+<a href="#assistant">AI Assistant</a>
+</nav>
+</header>
+
+<section id="home" class="hero">
+<div>
+<h1>Explore History.<br>Connect with Culture.</h1>
+<p>AI-powered Chinese historical guide platform connecting travelers worldwide.</p>
+<a class="btn" href="#search">Find Your Guide</a>
+</div>
+</section>
+
+
+<section>
+<h2>Core Features</h2>
+<div class="cards">
+<div class="card"><h3>🤖 AI Matching</h3><p>Find the right guide instantly according to destination and interests.</p></div>
+<div class="card"><h3>🌍 Guide Network</h3><p>Connect global Chinese-speaking historical experts.</p></div>
+<div class="card"><h3>🗺 Smart Travel Planning</h3><p>Customized cultural routes for every traveler.</p></div>
+<div class="card"><h3>💬 AI Assistance</h3><p>Translation and historical explanation anytime.</p></div>
+</div>
+</section>
+
+
+<section id="search">
+<h2>AI Guide Search Simulation</h2>
+<div class="box search">
+<p>Tell AI your travel needs:</p>
+<input placeholder="Example: I want a Chinese-speaking guide for Rome history...">
+<button onclick="recommend()">Search AI Guide</button>
+<p id="result"></p>
+</div>
+</section>
+
+
+<section id="guides">
+<h2>Recommended Guide Profile</h2>
+<div class="guide">
+<div class="box">
+<h3>👩‍🏫 Li Wei</h3>
+<p>Chinese Historical Expert</p>
+<p>📍 Rome, Italy</p>
+<p>⭐ 4.9 Rating</p>
+<p>Specialty: Ancient Chinese-Western cultural connections</p>
+<a class="btn" href="#booking">Book Guide</a>
+</div>
+
+<div class="box">
+<h3>Experience</h3>
+<p>10 years guiding international travelers.</p>
+<p>Languages: Chinese / English / Italian</p>
+</div>
+</div>
+</section>
+
+
+<section id="booking">
+<h2>Booking Page</h2>
+<div class="box">
+<p>Guide: Li Wei</p>
+<p>Date: 20 August 2026</p>
+<p>Route: Rome Historical Cultural Tour</p>
+<button onclick="alert('Booking Confirmed!')">Confirm Booking</button>
+</div>
+</section>
+
+
+<section id="assistant">
+<h2>ChatGPT-style Historical AI Assistant</h2>
+<div class="chat">
+<div class="message">Traveler: What is the history of the Colosseum?</div>
+<div class="message">AI Guide: The Colosseum was built in ancient Rome and represents Roman engineering and cultural development.</div>
+<div class="message">Traveler: Explain it in Chinese.</div>
+<div class="message">AI Guide: 罗马斗兽场是古罗马文明的重要象征，体现了当时建筑技术和社会文化。</div>
+</div>
+</section>
+
+
+<footer>
+Global Chinese Historical Guide AI Platform © 2026
+</footer>
+
+
+<script>
+function recommend(){
+document.getElementById("result").innerHTML=
+"✨ AI Recommendation: Li Wei, Rome Chinese Historical Guide, matches your interests (98%).";
+}
+</script>
+
+</body>
+</html>
